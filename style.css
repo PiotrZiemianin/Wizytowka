@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,300&display=swap');
+*
+{
+    box-sizing: border-box;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: bold;
+}
+body{
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    min-height: 100vh;
+}
+.header{
+    text-align: center;
+    font-size: 2em;
+}
+.box_1{
+    float: left;
+    width: 250px;
+    min-height: 82vh;
+    border: 3px solid white;
+    box-shadow: 5px 5px lightblue;
+    padding: 10px;
+}
+.box_2{
+    float: left;
+    min-width: 250px;
+    width: calc(100% - 270px);
+    min-height: 82vh;
+    border: 3px solid white;
+    box-shadow: 5px 5px lightblue;
+    margin-left: 20px;
+}
+.box_1 > h2{
+    text-align: center;
+    font-size: 2.5em;
+}
+.text{
+    font-size: 1.4em;
+    margin: 1% 1%;
+}
+.footer{
+    clear: both;
+    width: 100%;
+    text-align: center;
+    padding-top: 0.2%;
+}
+.menu{
+    font-size: 1.4em;
+}
+a
+{
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+}
+a:hover
+{
+    color: lightblue;
+    transform: scale(1.05); 
+    display: inline-block;
+}
+li
+{
+    display: flex;
+    position: relative;
+    text-decoration: none;
+}
+#contact{
+    width: 25%;
+    min-width: 300px;
+    margin-left: 10px;
+}
+.pole {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: transparent; 
+    border: 2px solid white; 
+    color: white; 
+}
+#button{
+    padding: 10px 20px;
+    border: 2px solid lightblue;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+#button:hover {
+    background: lightblue;
+    color: black;
+}
+::placeholder {
+    color: white;  
+    opacity: 1;        
+}
+#komunikat {
+    color: lightgreen;
+}
